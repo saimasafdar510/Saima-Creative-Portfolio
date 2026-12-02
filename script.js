@@ -1,7 +1,7 @@
 
 // Reveal sections when they enter the screen
 const revealElements = document.querySelectorAll(
-  '.about, .skills, .projects, .contact, .skill-card, .project-card'
+  '.about, .skills, .projects, .certifications, .contact, .skill-card, .project-card, .certification-card'
 );
 
 revealElements.forEach(element => {
@@ -22,7 +22,7 @@ const observer = new IntersectionObserver(entries => {
 
 revealElements.forEach(element => observer.observe(element));
 
-// Interactive profile card movement on mouse hover
+// Interactive profile card movement
 const visual = document.querySelector('.hero-visual');
 const profile = document.querySelector('.profile-card');
 
