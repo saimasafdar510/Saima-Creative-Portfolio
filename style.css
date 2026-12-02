@@ -822,3 +822,58 @@ footer > a:last-child {
     scroll-behavior: auto !important;
   }
 }
+
+/* Probability for AI project cards */
+.probability-project-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.probability-project-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.probability-project-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s ease, filter 0.55s ease;
+}
+
+.probability-project-card:hover .probability-project-image img {
+  transform: scale(1.07);
+  filter: brightness(1.12);
+}
+
+.probability-project-info {
+  flex: 1;
+}
+
+.probability-pdf-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 38px;
+  text-align: center;
+}
+
+.probability-pdf-link {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.probability-pdf-link:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(130, 90, 255, 0.3);
+}
+
+@media (max-width: 550px) {
+  .probability-pdf-link {
+    max-width: 100%;
+    font-size: 13px;
+  }
+}
