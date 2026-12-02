@@ -1,66 +1,62 @@
+﻿# Saima Creative Portfolio
 
-# Saima Creative Portfolio
-
-A modern, responsive personal portfolio website showcasing my skills, projects, and interest in Web Development and Cloud Computing.
+A modern, responsive personal portfolio showcasing my work and learning journey in Web Development, Artificial Intelligence, and Cloud Computing.
 
 ## Live Website
 
 [Visit My Portfolio](https://saimasafdar510.github.io/Saima-Creative-Portfolio/)
 
-## About the Project
+## About Me
 
-This portfolio was created as a beginner cloud computing and web development project. It presents my introduction, technical skills, selected projects, and contact information in a modern interface.
+I am Saima Safdar, a Computer Science student passionate about web development, artificial intelligence, and cloud computing.
 
 ## Technologies Used
 
-- HTML5 – Website structure
-- CSS3 – Styling, responsive layout, animations and visual effects
-- JavaScript – Interactive functionality
-- Git – Version control
-- GitHub – Code repository
-- GitHub Actions – Automated deployment workflow
-- GitHub Pages – Website hosting
+- HTML5
+- CSS3
+- JavaScript
+- Python
+- Django
+- Git and GitHub
+- GitHub Pages
 
 ## Main Features
 
-- Modern dark-themed user interface
-- Responsive website layout
-- Animated floating technology cards
+- Modern dark-themed interface
+- Responsive design
+- Floating animations
 - Interactive hover effects
-- About Me section
-- Skills and Technologies section
-- Featured Projects section
-- Contact section
-- Live website deployment
+- About, Skills, Projects, Certifications and Contact sections
+- Individual project thumbnails
+- Probability for AI PDF portfolio
 
-## Project Structure
+## Featured Projects
 
-```text
-Cloud_Portfolio_Project/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
+### Web Development and AI
 
-## Deployment Process
+1. AI Interview Coach
+2. AJ Shop
+3. Cloud Portfolio
 
-This website is hosted using GitHub Pages.
+### Probability for AI
 
-1. Website source code is stored in a GitHub repository.
-2. Changes are committed using Git.
-3. Updated code is pushed to the GitHub main branch.
-4. GitHub Actions runs the Pages build and deployment workflow.
-5. GitHub Pages publishes the updated website.
+4. Medical Test Detective
+5. Forest or Farmland?
+6. The AI Doctor
+7. Rewrite GPT-2
+8. Planet Hunters
+9. The Hidden Chamber
+10. Small Art Model
+11. Word Detective
+12. Inference Time Calculator
 
-## Future Improvements
+## Probability for AI Portfolio
 
-- Add more projects.
-- Improve accessibility and responsiveness.
-- Explore AWS S3 static website hosting.
-- Explore Azure Static Web Apps.
-- Learn more about cloud deployment and CI/CD.
+[View Full Probability for AI Portfolio (PDF)](assets/certificates/probability-for-ai-portfolio.pdf)
+
+## Deployment
+
+Hosted using GitHub Pages. Source code is maintained on GitHub, with changes committed and pushed through Git.
 
 ## Author
 
@@ -68,8 +64,9 @@ This website is hosted using GitHub Pages.
 
 Computer Science Student
 
-GitHub: [saimasafdar510](https://github.com/saimasafdar510)
+- GitHub: https://github.com/saimasafdar510
+- Portfolio: https://saimasafdar510.github.io/Saima-Creative-Portfolio/
 
 ---
 
-© 2026 Saima Safdar. All Rights Reserved.
+Copyright 2026 Saima Safdar. All Rights Reserved.
